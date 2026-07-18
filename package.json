@@ -1,0 +1,18 @@
+{
+  "name": "notes-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Notes App sederhana dengan Supabase Auth + Postgres (Row Level Security). Studi kasus tugas Perancangan dan Implementasi Sistem Aman Berbasis Cloud.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "next": "^16.2.10",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
